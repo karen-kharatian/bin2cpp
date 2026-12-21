@@ -1,8 +1,22 @@
-# bin2cpp
+<div align="center">
+	
+# bin2cpp (GUI + console)
+
+<a href="https://github.com/karen-kharatian/bin2cpp/releases/latest">
+  <img src="https://img.shields.io/badge/Download-Latest%20version-1E90FF?style=for-the-badge&logo=android&logoColor=white" height="40" alt="Download latest version">
+</a>
+&nbsp;
+<a href="https://k-soft.itch.io/bin2cpp/purchase">
+  <img src="https://img.shields.io/badge/Donate-FF8C00?style=for-the-badge" height="40" alt="Donate">
+</a>
+
+
+### A very fast and simple utility for converting a binary file into a C++ source file.
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Static Badge](https://img.shields.io/badge/C%2B%2B-17-blue?)](https://isocpp.org/)
 
-### A very fast and simple utility for converting a binary file into a C++ source file.
+</div>
 
 ### Where it can be used
 The resulting file can be used, for example, in **SFML** projects. As is known, SFML provides the function `openFromMemory(const void *data, std::size_t sizeInBytes)` for loading fonts, audio, images,  and other data from memory. However, the SFML library does not provide functions for loading resources into memory, so platform-specific functions must be used (for example, in WinAPI: FindResource, LoadResource, LockResource).
